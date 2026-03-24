@@ -1,0 +1,100 @@
+.section {
+  padding: var(--section-v) 0;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+.grid {
+  display: grid;
+  gap: 20px;
+}
+
+.card {
+  position: relative;
+  overflow: hidden;
+  padding: 30px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  border-top: 2px solid var(--color-gold);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent), var(--color-card);
+  text-align: left;
+}
+
+.number {
+  position: absolute;
+  top: 6px;
+  right: 18px;
+  font-family: var(--font-display);
+  font-size: 92px;
+  color: rgba(201, 169, 110, 0.08);
+}
+
+.icon {
+  color: var(--color-gold);
+}
+
+.card h2 {
+  margin-top: 20px;
+  font-size: 30px;
+}
+
+.card > p {
+  margin-top: 10px;
+  color: var(--color-text-muted);
+  line-height: 1.8;
+}
+
+.panel {
+  overflow: hidden;
+}
+
+.full {
+  margin-top: 18px;
+  color: var(--color-text-muted);
+  line-height: 1.9;
+}
+
+.panel ul {
+  display: grid;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.panel li {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  color: var(--color-text);
+}
+
+.panel li svg {
+  color: var(--color-gold);
+  flex: 0 0 auto;
+}
+
+.banner {
+  display: grid;
+  gap: 16px;
+  justify-items: center;
+  margin-top: 40px;
+  padding: 34px;
+  text-align: center;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  background: var(--color-surface);
+}
+
+.banner h3 {
+  font-size: clamp(30px, 4vw, 44px);
+}
+
+@media (min-width: 920px) {
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

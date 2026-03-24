@@ -1,0 +1,37 @@
+.header {
+  display: grid;
+  gap: 14px;
+}
+
+.center {
+  text-align: center;
+  justify-items: center;
+}
+
+.label {
+  font-size: 11px;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: var(--color-gold);
+}
+
+.line {
+  width: 48px;
+  height: 1px;
+  background: var(--color-gold);
+}
+
+.title {
+  font-size: clamp(34px, 4vw, 58px);
+}
+
+.title em {
+  color: var(--color-gold);
+  font-style: italic;
+}
+
+.subtitle {
+  max-width: 640px;
+  color: var(--color-text-muted);
+  line-height: 1.9;
+}

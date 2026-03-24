@@ -1,0 +1,72 @@
+.section {
+  padding: var(--section-v) 0;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+.viewport {
+  overflow: hidden;
+  margin-top: 40px;
+  mask-image: linear-gradient(to right, transparent, black 12%, black 88%, transparent);
+}
+
+.track {
+  display: flex;
+  width: max-content;
+  animation: marquee 28s linear infinite;
+}
+
+.viewport:hover .track {
+  animation-play-state: paused;
+}
+
+.card {
+  width: 360px;
+  flex-shrink: 0;
+  margin-right: 24px;
+  padding: 28px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  border-left: 2px solid rgba(201, 169, 110, 0.35);
+  background: var(--color-card);
+  box-shadow: var(--shadow-soft);
+}
+
+.stars {
+  display: flex;
+  gap: 4px;
+  color: var(--color-gold);
+}
+
+.quote {
+  margin: 16px 0;
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-style: italic;
+  line-height: 1.8;
+}
+
+.card strong {
+  display: block;
+  font-size: 14px;
+}
+
+.card span {
+  display: block;
+  margin-top: 6px;
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .track {
+    width: auto;
+    flex-wrap: wrap;
+    animation: none;
+  }
+}

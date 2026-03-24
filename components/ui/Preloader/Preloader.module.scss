@@ -1,0 +1,95 @@
+.preloader {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background:
+    radial-gradient(circle at center, rgba(220, 180, 130, 0.14), transparent 28%),
+    linear-gradient(180deg, #241d18 0%, #17120f 100%);
+}
+
+.centerWrap {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: grid;
+  justify-items: center;
+}
+
+.brand {
+  display: grid;
+  justify-items: center;
+  gap: 14px;
+}
+
+.logoWrap {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 112px;
+  height: 112px;
+}
+
+.logoWrap img {
+  position: relative;
+  z-index: 1;
+  border-radius: 50%;
+}
+
+.logoGlow {
+  position: absolute;
+  inset: 8px;
+  border: 1px solid rgba(220, 180, 130, 0.35);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 14px rgba(220, 180, 130, 0.06),
+    0 0 34px rgba(220, 180, 130, 0.18);
+}
+
+.wordmark {
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+}
+
+.text {
+  font-size: 15px;
+  letter-spacing: 6px;
+  text-transform: uppercase;
+  color: #f8f2ea;
+}
+
+.caption {
+  font-size: 10px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: rgba(248, 242, 234, 0.58);
+}
+
+.loader {
+  position: relative;
+  width: 220px;
+  height: 1px;
+  margin-top: 32px;
+}
+
+.track,
+.fill {
+  position: absolute;
+  inset: 0;
+  transform-origin: left;
+}
+
+.track {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.fill {
+  background: var(--color-gold);
+}
+
+@media (max-width: 640px) {
+  .loader {
+    width: 180px;
+  }
+}

@@ -1,0 +1,124 @@
+.hero {
+  position: relative;
+  height: 100svh;
+  min-height: 760px;
+  overflow: hidden;
+}
+
+.media,
+.fallback,
+.video {
+  position: absolute;
+  inset: 0;
+}
+
+.video,
+.fallback {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  animation: hero-zoom 6s var(--ease-smooth) forwards;
+}
+
+.fallback {
+  z-index: 0;
+  transition: opacity 0.45s var(--ease-smooth);
+}
+
+.video {
+  z-index: 1;
+}
+
+.fallbackHidden {
+  opacity: 0;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background:
+    linear-gradient(to bottom, rgba(20, 16, 12, 0.18) 0%, rgba(20, 16, 12, 0.08) 28%, rgba(20, 16, 12, 0.4) 74%, rgba(20, 16, 12, 0.62) 100%),
+    linear-gradient(to right, rgba(20, 16, 12, 0.34) 0%, transparent 55%);
+}
+
+.content {
+  position: absolute;
+  z-index: 3;
+  left: var(--gutter);
+  right: var(--gutter);
+  bottom: clamp(40px, 6vh, 80px);
+  max-width: 860px;
+}
+
+.label {
+  display: inline-block;
+  margin-bottom: 18px;
+  color: var(--color-gold);
+  font-size: 10px;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+}
+
+.line {
+  display: block;
+  width: 40px;
+  height: 1px;
+  margin-bottom: 18px;
+  background: var(--color-gold);
+  transform-origin: left;
+}
+
+.heading {
+  font-size: clamp(48px, 7.5vw, 100px);
+}
+
+.wordLine {
+  line-height: 0.98;
+}
+
+.wordWrap {
+  display: inline-block;
+  overflow: hidden;
+}
+
+.wordLine span > span {
+  display: inline-block;
+}
+
+.gold {
+  color: var(--color-gold);
+}
+
+.subtitle {
+  margin-top: 20px;
+  max-width: 520px;
+  color: rgba(255, 255, 255, 0.82);
+  letter-spacing: 2px;
+  font-size: clamp(14px, 1.4vw, 18px);
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.scroll {
+  position: absolute;
+  bottom: 28px;
+  left: 50%;
+  z-index: 3;
+  transform: translateX(-50%);
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  color: rgba(245, 239, 230, 0.74);
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.scroll svg {
+  animation: bounce-y 1.8s infinite;
+}

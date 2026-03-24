@@ -1,0 +1,127 @@
+.card {
+  padding: 28px;
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--color-border);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.75), rgba(255, 250, 244, 0.96));
+  box-shadow: var(--shadow-soft);
+}
+
+.form {
+  display: grid;
+  gap: 10px;
+}
+
+.field {
+  position: relative;
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  background: #fffdf9;
+  color: var(--color-text);
+  padding: 22px 16px 10px;
+  transition: border-color var(--transition-fast);
+}
+
+.field textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  outline: none;
+  border-color: var(--color-gold);
+}
+
+.field label {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 14px;
+  color: var(--color-text-muted);
+  transition: transform var(--transition-fast), font-size var(--transition-fast),
+    color var(--transition-fast), letter-spacing var(--transition-fast);
+  pointer-events: none;
+}
+
+.field:has(textarea) label {
+  top: 22px;
+  transform: none;
+}
+
+.field:focus-within label,
+.floating label,
+.field:has(textarea):focus-within label {
+  transform: translateY(-130%) translateX(-4px);
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--color-gold);
+}
+
+.field:has(textarea).floating label {
+  transform: translateY(-130%) translateX(-4px);
+}
+
+.error {
+  color: var(--color-error);
+  font-size: 12px;
+  line-height: 1.4;
+  overflow: hidden;
+}
+
+.honeypot {
+  display: none;
+}
+
+.submit {
+  width: 100%;
+  margin-top: 8px;
+}
+
+.successButton {
+  background: var(--color-success);
+}
+
+.serverError {
+  color: var(--color-error);
+  font-size: 13px;
+}
+
+.successCard {
+  display: grid;
+  gap: 12px;
+  margin-top: 20px;
+  padding: 22px;
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(46, 204, 113, 0.4);
+  background: rgba(46, 204, 113, 0.08);
+}
+
+.successCard svg {
+  color: var(--color-success);
+}
+
+.successCard h3 {
+  font-size: 32px;
+  font-style: italic;
+  color: var(--color-gold);
+}
+
+.successCard p {
+  color: var(--color-text-muted);
+}
+
+.successCard a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-text);
+}

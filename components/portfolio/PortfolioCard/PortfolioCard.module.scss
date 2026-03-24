@@ -1,0 +1,54 @@
+.card {
+  position: relative;
+  overflow: hidden;
+  min-height: 340px;
+  border-radius: var(--radius-lg);
+  cursor: pointer;
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-soft);
+}
+
+.imageWrap,
+.overlay {
+  position: absolute;
+  inset: 0;
+}
+
+.imageWrap img {
+  object-fit: cover;
+}
+
+.overlay {
+  background: linear-gradient(to top, rgba(27, 21, 15, 0.9) 0%, rgba(27, 21, 15, 0.08) 50%);
+  opacity: 0.78;
+}
+
+.content {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 24px;
+  display: grid;
+  gap: 8px;
+}
+
+.category {
+  justify-self: start;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--color-gold);
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--color-gold);
+}
+
+.content h3 {
+  font-size: 24px;
+}
+
+.content svg {
+  color: var(--color-gold);
+}
